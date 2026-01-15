@@ -1,0 +1,5 @@
+Layout:HomeLayout
+Layout:MainLayout
+Layout:AlarmClientControl
+Layout:Trends
+ScreenProfile:SingleScreen
